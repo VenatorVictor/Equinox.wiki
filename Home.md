@@ -3,6 +3,12 @@
 Equinox is a seasons mod for NeoForge 1.21.1: four seasons, its own temperatures for every biome, snow that falls in
 winter and melts in the rain, crops that grow by temperature and colors that change through the year.
 
+| Spring | Summer |
+|:---:|:---:|
+| ![Spring](images/season-spring.jpg) | ![Summer](images/season-summer.jpg) |
+| **Autumn** | **Winter** |
+| ![Autumn](images/season-autumn.jpg) | ![Winter](images/season-winter.jpg) |
+
 ## Pages
 
 - [[Seasons]]: the calendar, season parts, day length and yearly variation
