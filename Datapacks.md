@@ -43,7 +43,8 @@ it snows); it sets how deep natural snow gets:
 | 200 to 269 | 4 |
 | 270 or more | 6 |
 
-Biomes without a value get 2 layers. `/season` shows the value.
+Biomes without a value get 2 layers. While `snow_locks` is on, 0 days means the biome never gets snow. `/season`
+shows the value.
 
 ## Crop ranges: `equinox:crop_climate`
 
