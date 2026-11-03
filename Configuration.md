@@ -25,5 +25,6 @@ Server settings are sent to the clients.
 | `climate_zones` | true | winter fades out near jungles and deserts |
 | `seasonal_crops` | true | crops grow by temperature |
 | `latitude` | 40 | seasonal day length, 0 = off |
+| `day_minutes` | 20 | real minutes per Minecraft day, 0 = leave the world's speed |
 
 See the descriptions in the config screen or the files for everything else.

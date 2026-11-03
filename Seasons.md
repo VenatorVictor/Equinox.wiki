@@ -22,3 +22,10 @@ No two years are the same:
 ## Day length
 
 Summer days are long and winter days short, as at the latitude set by `latitude` (default 40°, 0 = no change).
+
+## Real length of a day
+
+`day_minutes` sets how many real minutes one Minecraft day lasts, day and night together (default 20, like vanilla).
+At 30 a day is 1.5 times longer. The seasonal split between day and night stays, and a season keeps its number of
+days, so longer days also make the year longer in real time. 0 leaves the world's own speed alone, for example one
+set with NeoForge's `/neoforge day length` command.
