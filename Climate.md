@@ -3,8 +3,7 @@
 Every place has an air temperature in °C, worked out from:
 
 1. **The biome's year**: each biome has a night and noon temperature, and optionally its own values for the middle of
-   each season (data map `equinox:celsius`, see [[Datapacks]]). Vanilla biomes follow real places' 1991-2020 climate
-   normals.
+   each season (data map `equinox:celsius`, see [[Datapacks]]).
 2. **The climate zone**: biomes without their own year take the seasonal change of their zone (temperate, boreal,
    tundra, alpine, mild, deserts, oceans, rainforest, savanna, monsoon...). Zones come from the biome tags
    `equinox:climate/<zone>`; their changes are in the config option `celsius_changes`.

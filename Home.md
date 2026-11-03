@@ -1,7 +1,7 @@
 # Equinox wiki
 
-Equinox is a seasons mod for NeoForge 1.21.1: four seasons, a climate in °C for every biome, snow that builds up and
-melts, crops that grow by temperature and colors that change through the year.
+Equinox is a seasons mod for NeoForge 1.21.1: four seasons, its own temperatures for every biome, snow that falls in
+winter and melts in the rain, crops that grow by temperature and colors that change through the year.
 
 ## Pages
 
