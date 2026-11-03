@@ -19,9 +19,11 @@ All client side, set in `equinox-client.toml`.
   `OFF` uses the earlier colors.
 - **Seasonal textures**: flowers bud, bloom and go to seed, and some plants change through the year
   (`seasonal_textures`).
-- **Leaf fall**: oaks lose their leaves one by one in November and cherries in October, showing the twigs behind them,
-  and stay bare in winter. Oak leaves come back in late spring; cherries go from bare twigs to blossoms. Made from
-  the active leaf texture, so resource packs with the vanilla leaf shapes keep their colors.
+- **Leaf fall**: oaks and azaleas lose their leaves one by one in November, birches and cherries in October, showing
+  the twigs behind them, and stay bare in winter. The leaves come back in spring; cherries bloom on bare twigs while
+  their leaves come back, and flowering azaleas open their flowers in May (bud, half open, full) and look like plain
+  azaleas after the bloom. Azaleas in caves keep their leaves. Made from the active leaf texture, so resource packs
+  with the same leaf shapes keep their colors.
 - **Crops** can look different by season (`crop_looks`, `crop_colors`).
 
 Biomes in the tag `equinox:no_seasons` keep their colors.
