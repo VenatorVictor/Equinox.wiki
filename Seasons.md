@@ -1,0 +1,24 @@
+# Seasons
+
+The year has four seasons, **Spring**, **Summer**, **Autumn** and **Winter**, each split into an **early**, **mid** and
+**late** part. A season lasts 42 days by default (`days_per_season`), so a year is 168 days.
+
+Only the Overworld has seasons.
+
+## Temperature lag
+
+The weather runs a bit behind the calendar, like in the real world: the coldest days come after the middle of winter.
+`temperature_lag` sets how far behind, as a share of a season (default 1/3). The temperature, snow, crop seasons and
+the colors follow the lagged year; day length, the tropical wet and dry seasons and the season shown stay on the calendar.
+
+## Variation
+
+No two years are the same:
+
+- `season_variation`: each season is warmer or colder than usual by a random amount.
+- `daily_variation`: each day is warmer or colder on top of that.
+- `fixed_variation_seed`: 0 uses the world seed; any other number gives the same years in every world.
+
+## Day length
+
+Summer days are long and winter days short, as at the latitude set by `latitude` (default 40°, 0 = no change).
