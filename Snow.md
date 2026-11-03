@@ -22,5 +22,6 @@ animation as it appears and melts (`animation`, `animation_ms`, `animation_dista
 
 ## How much snow
 
-The data map `equinox:snow` gives the number of days a year snow lies in a biome (like a real place's average, out of
-365). See [[Datapacks]].
+How often it snows comes from the biome's temperature (see [[Climate]]): snow falls when the day's average is below
+about 0.5 °C. How deep natural snow gets depends on the biome: 1 to 6 layers, set by the data map `equinox:snow`
+(see [[Datapacks]]). Players can still stack snow to a full block.

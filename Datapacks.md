@@ -24,7 +24,7 @@ Example (made-up values):
 
 In cave biomes the value replaces the season and the depth.
 
-## Snow days: `equinox:snow`
+## Snow depth: `equinox:snow`
 
 `data/<namespace>/data_maps/worldgen/biome/snow.json`
 
@@ -32,8 +32,18 @@ In cave biomes the value replaces the season and the depth.
 { "values": { "minecraft:forest": {"days": 42} } }
 ```
 
-How many days a year snow lies in the biome, out of 365 (a real place's average). It's a share of the year, so it fits
-any `days_per_season`. 0 = never, 365 = all year.
+How many days a year snow lies in the biome, out of 365. It doesn't change the climate (the temperature decides when
+it snows); it sets how deep natural snow gets:
+
+| Days | Max layers |
+|---|---|
+| under 60 | 1 |
+| 60 to 119 | 2 |
+| 120 to 199 | 3 |
+| 200 to 269 | 4 |
+| 270 or more | 6 |
+
+Biomes without a value get 2 layers. `/season` shows the value.
 
 ## Crop ranges: `equinox:crop_climate`
 
