@@ -5,6 +5,12 @@ The year has four seasons, **Spring**, **Summer**, **Autumn** and **Winter**, ea
 
 Only the Overworld has seasons.
 
+| Spring | Summer |
+|:---:|:---:|
+| ![Spring](images/season-spring.jpg) | ![Summer](images/season-summer.jpg) |
+| **Autumn** | **Winter** |
+| ![Autumn](images/season-autumn.jpg) | ![Winter](images/season-winter.jpg) |
+
 ## Temperature lag
 
 The weather runs a bit behind the calendar, like in the real world: the coldest days come after the middle of winter.
