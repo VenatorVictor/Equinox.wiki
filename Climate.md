@@ -17,6 +17,15 @@ Every place has an air temperature in °C, worked out from:
 
 Tropical zones get wet and dry seasons instead of a winter.
 
+## Climate zones on a real map
+
+![Biomes and Equinox climate zones](images/climate-zones.png)
+
+Left: the biomes of a Large Biomes world. The red lines are Minecraft's temperature bands (frozen, cold, temperate,
+warm, hot). Right: how much of the winter's cold Equinox gives each place. Blue is the full winter; toward the warm
+band it fades to orange, no winter at all, so forests next to jungles stay free of snow while the same forests farther
+north still freeze. White areas are snowy biomes that keep their snow all year.
+
 Minecraft's own biome temperature (used for snow, rain and freezing) follows the °C: 30 °C per unit, 0.15 (where snow
 starts) at about 0 °C.
 

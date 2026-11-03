@@ -17,7 +17,8 @@ turned off.
 
 ## Snowy plants
 
-Snow settles in grass, flowers and plants and on fences and walls, instead of replacing them. On the client, snow has an
+Snow settles in grass, flowers and plants and on fences, gates and walls, instead of replacing them, up to 6 layers
+(as much as natural snow gets). On the client, snow has an
 animation as it appears and melts (`animation`, `animation_ms`, `animation_distance`).
 
 ## How much snow
