@@ -18,7 +18,6 @@ Server settings are sent to the clients.
 | Option | Default | |
 |---|---|---|
 | `days_per_season` | 42 | days in one season |
-| `temperature_lag` | 1/3 | how far the weather runs behind the calendar, in seasons |
 | `season_variation` | 0.067 | random warmer or colder seasons |
 | `daily_variation` | 0.133 | random warmer or colder days |
 | `blend_radius` | 64 | climate blending distance in blocks |

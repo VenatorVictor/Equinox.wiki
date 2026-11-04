@@ -11,11 +11,12 @@ Only the Overworld has seasons.
 | **Autumn** | **Winter** |
 | ![Autumn](images/season-autumn.jpg) | ![Winter](images/season-winter.jpg) |
 
-## Temperature lag
+## Calendar
 
-The weather runs a bit behind the calendar, like in the real world: the coldest days come after the middle of winter.
-`temperature_lag` sets how far behind, as a share of a season (default 1/3). The temperature, snow, crop seasons and
-the colors follow the lagged year; day length, the tropical wet and dry seasons and the season shown stay on the calendar.
+A world starts on the spring equinox. The seasons start at the equinoxes and solstices, as on Earth: the longest day
+is the first day of summer, the shortest the first day of winter. Because the seasons already sit behind the sun,
+the warmest days come in mid summer and the coldest in mid winter, so the temperature, snow, crops and colors all
+follow the calendar.
 
 ## Variation
 
@@ -27,7 +28,8 @@ No two years are the same:
 
 ## Day length
 
-Summer days are long and winter days short, as at the latitude set by `latitude` (default 40°, 0 = no change).
+Summer days are long and winter days short, as at the latitude set by `latitude` (default 40°, 0 = no change). The
+days are vanilla's on the equinoxes (first day of spring and of autumn).
 
 ## Real length of a day
 
