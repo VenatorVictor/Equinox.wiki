@@ -29,6 +29,11 @@ farms and wild crops from other mods, and they never come back. Villages would s
 world would lose what its generation made. With `PLANTED`, the world's own crops survive the year, and the crops you
 farm still have to be protected.
 
+![Wild crops around a generated village](images/wild-crops.jpg)
+
+*Every crop in this picture came with the world. With `ALL`, the first frost would kill them all and they would never
+come back; that is why the option exists.*
+
 A crop counts as planted when a player (or a machine acting as one) placed it. Crops planted by villagers count as
 wild. Crops planted before the option existed have no mark, so they count as wild too.
 
