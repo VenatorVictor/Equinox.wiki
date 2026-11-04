@@ -17,25 +17,19 @@ Crops that die become a dead crop. Other plants (saplings, berries, sugar cane, 
 
 ## Which crops die
 
-The option `crops_that_die` sets which crops die for good:
-
-| Value | |
+| `crops_that_die` | |
 |---|---|
-| `PLANTED` (default) | only crops a player planted die for good. Wild crops get the frozen or dried look until the cold or heat is over, then come back as they were. |
-| `ALL` | every crop dies for good. |
+| `PLANTED` (default) | Only crops a player planted die for good. Wild ones look frozen or dried until the weather turns, then recover. |
+| `ALL` | Every crop dies for good. |
 
-Why: without it, the first frost of the year kills every crop the world generated, the wheat and carrots in village
-farms and wild crops from other mods, and they never come back. Villages would stay with dead fields forever and the
-world would lose what its generation made. With `PLANTED`, the world's own crops survive the year, and the crops you
-farm still have to be protected.
+A world is full of crops it generated: village fields, wild crops from other mods. If frost could kill them for good,
+the first winter would leave every village with dead fields for the rest of the world's life. `PLANTED` keeps the
+world as it was generated, while your own farms still need protecting.
 
 ![Wild crops around a generated village](images/wild-crops.jpg)
 
-*Every crop in this picture came with the world. With `ALL`, the first frost would kill them all and they would never
-come back; that is why the option exists.*
-
-A crop counts as planted when a player (or a machine acting as one) placed it. Crops planted by villagers count as
-wild. Crops planted before the option existed have no mark, so they count as wild too.
+A crop counts as planted when a player, or a machine acting as one, placed it. Villager crops, and crops planted before
+the option existed, count as wild.
 
 ## Looks
 
