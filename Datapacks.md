@@ -68,4 +68,5 @@ See [[Crops]] for what each value means.
 | `equinox:no_seasons` | biome | keeps its colors all year |
 | `equinox:tropical` | biome | biomes in no climate tag that get the tropical monsoon climate |
 | `equinox:always_snow` | biome | snow all year (while `snow_locks` is on) |
+| `equinox:geothermal` | biome | has geothermal patches: warm all winter there (see [[Climate]]); empty by default |
 | `equinox:spring_crops`, `summer_crops`, `autumn_crops`, `winter_crops`, `year_round_crops` | block and item | crop seasons, used for crops without a range |
