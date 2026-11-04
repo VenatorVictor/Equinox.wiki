@@ -24,6 +24,19 @@ All client side, set in `equinox-client.toml`.
   their leaves come back, and flowering azaleas open their flowers in May (bud, half open, full) and look like plain
   azaleas after the bloom. Azaleas in caves keep their leaves. Made from the active leaf texture, so resource packs
   with the same leaf shapes keep their colors.
+- **Tree flowers, seeds and cones** (seasonal biomes): about a third of oak, birch and spruce leaf blocks bear. Right
+  click the ripe ones to pick them (they come back the next year); a bearing leaf block that breaks while they're ripe
+  drops them too. Planting one grows the tree's sapling.
+
+  | Tree | Flowers | Bearing blocks | Ripe (pick) | Item |
+  |---|---|---|---|---|
+  | Oak | catkins in late spring | tiny red flowers grow into acorns over the summer | mid September to late October | Acorn |
+  | Birch | dark catkins on the bare twigs all winter, yellow at leaf-out | seed catkins, green all summer, brown in autumn | late September to early November | Birch Seeds |
+  | Spruce | red pollen cones at the end of late spring | seed cones, red in spring, green in summer, brown in early autumn; old cones stay over winter | mid September to late October | Spruce Cone |
+
+- **Snow on leaves**: leaves under a snow layer get snow on the top of their leaves, twigs, catkins and cones (bare
+  twigs in winter have their own snowy look). Only where a real snow layer lies on them.
+
 - **Crops** can look different by season (`crop_looks`, `crop_colors`).
 
 Biomes in the tag `equinox:no_seasons` keep their colors.

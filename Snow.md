@@ -21,8 +21,12 @@ Snow settles in grass, flowers and plants and on fences, gates and walls, instea
 (as much as natural snow gets). On the client, snow has an
 animation as it appears and melts (`animation`, `animation_ms`, `animation_distance`).
 
+Fences, gates, walls and the tops of stairs and slabs show a snow cap on their faces only where real snow lies on
+them. Leaves only show the snow layer lying on them (see [[Colors]] for the snow on their texture). Bottom slabs and
+the lower step of stairs get no snow (a snow layer can't lie there).
+
 ## How much snow
 
 How often it snows comes from the biome's temperature (see [[Climate]]): snow falls when the day's average is below
-about 0.5 °C. How deep natural snow gets depends on the biome: 1 to 6 layers, set by the data map `equinox:snow`
+about 0.5 °C. Once it lies, snow covers every open block alike (no patches); the colder it stayed, the deeper. How deep natural snow gets depends on the biome: 1 to 6 layers, set by the data map `equinox:snow`
 (see [[Datapacks]]). Players can still stack snow to a full block.
