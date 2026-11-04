@@ -16,6 +16,15 @@ chances). Bone meal follows the same rules.
 Crops on farmland that die become a dead crop. Other plants (saplings, berries, sugar cane, cocoa...) only slow down or
 stop.
 
+## Looks
+
+Crops that grow slowly or stop show it: a cold look (greyer, a little blue) or a heat look (dry yellow), in 4
+strengths as they get further past their limits. Crops killed by frost or heat get a frozen, snowy or dried look.
+Sugar cane, cactus and bamboo get the cold and heat looks but never die; sugar cane without water looks dry, or
+frozen when its water froze. The looks are made from each crop's own texture, so modded crops get them too.
+
+![Crop looks: normal, cold 1-4, heat 1-4, dead frost, dead with snow, dead from heat](images/crop-looks.png)
+
 ## Heaters and coolers
 
 Blocks near a crop keep it warmer or cooler: fire, campfires, lava, furnaces, torches, lanterns, magma and glowing blocks protect crops
