@@ -24,6 +24,7 @@ Server settings are sent to the clients.
 | `blend_radius` | 64 | climate blending distance in blocks |
 | `climate_zones` | true | winter fades out near jungles and deserts |
 | `seasonal_crops` | true | crops grow by temperature |
+| `crops_that_die` | PLANTED | only crops a player planted die for good; wild ones come back (see [[Crops]]) |
 | `latitude` | 40 | seasonal day length, 0 = off |
 | `day_minutes` | 20 | real minutes per Minecraft day, 0 = leave the world's speed |
 

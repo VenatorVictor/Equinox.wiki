@@ -13,8 +13,24 @@ Crops follow the temperature in °C. Each crop has a range:
 Between `grows_from` and `ideal_min`, and between `ideal_max` and `grows_to`, crops grow slowly (1 in `slow_growth`
 chances). Bone meal follows the same rules.
 
-Crops on farmland that die become a dead crop. Other plants (saplings, berries, sugar cane, cocoa...) only slow down or
-stop.
+Crops that die become a dead crop. Other plants (saplings, berries, sugar cane, cocoa...) only slow down or stop.
+
+## Which crops die
+
+The option `crops_that_die` sets which crops die for good:
+
+| Value | |
+|---|---|
+| `PLANTED` (default) | only crops a player planted die for good. Wild crops get the frozen or dried look until the cold or heat is over, then come back as they were. |
+| `ALL` | every crop dies for good. |
+
+Why: without it, the first frost of the year kills every crop the world generated, the wheat and carrots in village
+farms and wild crops from other mods, and they never come back. Villages would stay with dead fields forever and the
+world would lose what its generation made. With `PLANTED`, the world's own crops survive the year, and the crops you
+farm still have to be protected.
+
+A crop counts as planted when a player (or a machine acting as one) placed it. Crops planted by villagers count as
+wild. Crops planted before the option existed have no mark, so they count as wild too.
 
 ## Looks
 
