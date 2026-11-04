@@ -18,7 +18,7 @@ Example (made-up values):
 
 - `night`, `day`: air at midnight and noon in spring and autumn, °C.
 - `water` (optional): water temperature; else worked out from the air.
-- `seasons` (optional): the biome's own year, 8 values: night, day at mid spring, mid summer, mid autumn, mid winter
+- `seasons` (optional): the biome's own year, 8 values: night, day at the start of mid spring, mid summer, mid autumn, mid winter
   (a real place's April, July, October, January). Replaces the climate zone's change; `night` and `day` should then be
   the spring and autumn average.
 

@@ -14,9 +14,9 @@ Only the Overworld has seasons.
 ## Calendar
 
 A world starts on the spring equinox. The seasons start at the equinoxes and solstices, as on Earth: the longest day
-is the first day of summer, the shortest the first day of winter. Because the seasons already sit behind the sun,
-the warmest days come in mid summer and the coldest in mid winter, so the temperature, snow, crops and colors all
-follow the calendar.
+is the first day of summer, the shortest the first day of winter. The warmest days come at the start of mid summer
+and the coldest at the start of mid winter, about a month after the longest and shortest days, as on Earth. The
+temperature, snow, crops and colors all follow the calendar.
 
 ## Variation
 
