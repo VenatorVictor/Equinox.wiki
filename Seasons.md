@@ -11,6 +11,18 @@ Only the Overworld has seasons.
 | **Autumn** | **Winter** |
 | ![Autumn](images/season-autumn.jpg) | ![Winter](images/season-winter.jpg) |
 
+## Equinoxes and solstices
+
+Earth's axis is tilted, so through the year the Sun stands higher or lower in the sky. Four days mark the turns:
+
+- **Equinox** ("equal night"): the Sun is straight over the equator, so day and night are about 12 hours each,
+  everywhere. The **spring equinox** starts spring, the **autumn equinox** starts autumn.
+- **Solstice** ("sun stands still"): the Sun is at its highest or lowest. The **summer solstice** is the longest day
+  of the year and starts summer; the **winter solstice** is the shortest day and starts winter.
+
+Equinox (the mod) starts each season on its equinox or solstice, as on Earth, and the [[Calendar]] marks them with a
+band of the new season's colour. A new world starts on the **spring equinox**: the first day of spring.
+
 ## The year
 
 A year has 12 months of equal length (a third of a season: 8, 16, 24 or 32 days) and a world starts on the spring
@@ -32,11 +44,37 @@ shows the equinox or solstice.
 The year number turns on January 1. Equinox's days start at **midnight**: the date, the season, the week and the
 color steps change at midnight (vanilla's own day count, in F3 and `/time query day`, still turns at 6:00).
 
-## South
+## Day counter and calendar
 
-A negative `latitude` is the southern hemisphere: the seasons swap months, as in real life. Spring starts at the
-September equinox and summer at the December solstice; autumn and winter are the longer seasons. The world starts on
-the spring equinox, in September.
+Minecraft counts the world's days from 0 (F3, `/time query day`); its day turns at 6:00 in the morning. Equinox reads
+its own date from that counter:
+
+- **Day counter**: the world's days since it was created. Day 0 is the spring equinox (48-day seasons: March 10 of
+  year 1). Equinox's own day turns at midnight, so its date is 6 hours ahead of vanilla's counter between midnight
+  and 6:00.
+- **Calendar**: the counter turned into a date: month, day, year (turning on January 1), season, week and moon. The
+  months are the same in every year; the seasons start on their equinoxes and solstices within them.
+
+So the counter only goes up, while the calendar repeats every year. `/season set` and `/season add` move the counter
+(keeping the time of day); the calendar follows. In real time the counter follows the real date instead (one game
+day per real day).
+
+## North and south
+
+On Earth the seasons are opposite in the two halves of the world: when it's summer in the north (June) it's winter in
+the south. Equinox follows the sign of `latitude`:
+
+| | North (positive latitude, default 40) | South (negative latitude) |
+|---|---|---|
+| Spring starts | March equinox | September equinox |
+| Summer starts | June solstice | December solstice |
+| Autumn starts | September equinox | March equinox |
+| Winter starts | December solstice | June solstice |
+| Longer seasons | spring and summer | autumn and winter |
+| A new world starts | in March | in September |
+
+The size of the latitude (how far from the equator) only changes how long summer and winter days are; the season
+lengths are the same at any latitude.
 
 ## Weeks
 
@@ -75,7 +113,8 @@ example one set with NeoForge's `/neoforge day length` command.
 
 ## Real time
 
-`real_time` (off by default): the world follows the real clock and date.
+`real_time` (off by default): the world follows the real clock and date, instead of the game's own year. The
+seasons, the moon and the calendar are then the real ones where you live (north or south by `latitude`).
 
 - A day lasts 24 real hours; night in real life is night in game. `time_zone` picks the clock (for example
   `Europe/Lisbon`; empty: the server's own).

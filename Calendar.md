@@ -2,6 +2,10 @@
 
 The **Calendar** (Tools & Utilities) shows the date, in game time or in [[Seasons#real-time|real time]].
 
+![The calendar hanging on a wall: front, sides and back](images/calendar-block-3d.png)
+
+*The hanging calendar from the front, the sides and the back.*
+
 Recipe (shaped):
 
 | | | |
@@ -20,6 +24,11 @@ Recipe (shaped):
 - The item's sprite shows the season's colour.
 
 ## Pages
+
+![The month page](images/calendar-page-v13.png)
+
+*The month page (design preview; the built page also has a back arrow at the bottom left and the footer described
+below).*
 
 **Month page**: the season bar with the month and the year, the days by week (real time: Monday to Sunday, with the
 weekday names), today framed in red, past days crossed with a hand-drawn X, the first day of each new and full moon,
