@@ -20,7 +20,11 @@ Every place has an air temperature in °C, worked out from:
    there. The warmth fades in over a short band at each patch's edge. Equinox ships the tag empty; a world
    generation pack fills it.
 
-Tropical zones get wet and dry seasons instead of a winter.
+Every land zone has seasons, with its real swing: tropical zones barely change (savanna about 4 °C, jungle none) and
+get wet and dry seasons instead of a winter; leaves don't fall there. Oceans change a little and lag behind the land.
+Nether and End biomes keep their own °C, with no seasons and no depth change.
+
+The daily variation only changes the air temperature; snow and rain follow the season's curve.
 
 ## Climate zones on a real map
 
