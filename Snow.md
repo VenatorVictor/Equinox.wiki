@@ -22,7 +22,7 @@ Snow settles in grass, flowers and plants and on fences, gates and walls, instea
 animation as it appears and melts (`animation`, `animation_ms`, `animation_distance`).
 
 Fences, gates, walls and the tops of stairs and slabs show a snow cap on their faces only where real snow lies on
-them. Leaves only show the snow layer lying on them (see [[Colors]] for the snow on their texture). Bottom slabs and
+them. Leaves only show the snow layer lying on them (see [[Trees#snow-on-leaves|Trees]] for the snow on their texture). Bottom slabs and
 stairs get one thin layer of snow on every step (in vanilla no snow can lie there), also on roofs with nothing under
 them; a shovel takes it off first and it melts like other snow. Snow layers that fall (their support broken) land in
 fences, gates, walls, stairs and slabs the same way.

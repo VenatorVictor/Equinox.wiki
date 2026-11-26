@@ -1,8 +1,10 @@
 # Equinox wiki
 
-Equinox is a seasons mod for NeoForge 1.21.1: four seasons, its own temperatures for every biome, snow that falls in
-winter and melts in the rain, crops that grow by temperature and colors that change through the year. A calendar
-shows the date, and the world can follow the real clock and date.
+Equinox is a seasons mod for NeoForge 1.21.1. The seasons start on the equinoxes and solstices, with a calendar,
+a moon that drifts through the months and long summer and short winter days; the world can even follow the real
+date and clock. Every biome has its own °C year, snow falls and melts with the weather, crops grow by temperature,
+and trees and plants live through the year: leaves turn and fall, cherries bloom, oaks grow acorns you can pick and
+plant.
 
 | Spring | Summer |
 |:---:|:---:|
@@ -17,7 +19,8 @@ shows the date, and the world can follow the real clock and date.
 - [[Climate]]: how the temperature at a place is worked out
 - [[Snow]]: snowfall, snow cover, melting and freezing
 - [[Crops]]: growing by temperature, heaters and coolers, frost and heat
-- [[Colors]]: grass, leaves, flowers and textures
+- [[Trees]]: leaf colors and leaf fall, blossoms, catkins, acorns, seeds and cones
+- [[Colors]]: grass and foliage, flowers and seasonal textures, crop looks
 - [[Configuration]]: the config files and the config screen
 - [[Commands]]
 - [[Datapacks]]: data maps and tags for modpacks and other mods
