@@ -11,8 +11,8 @@ Performance), a description for each setting and its performance cost.
 | `config/equinox-common.toml` | server | snowfall, snow cover, snowy plants |
 | `config/equinox-client.toml` | client | colors, leaves, textures, crop looks, snow animation, Distant Horizons |
 
-Server settings are sent to the clients (the snow settings in `equinox-common.toml` not yet: keep them the same on
-the server and the clients). On a server, its own file decides;
+Server settings are sent to the clients, with the snow settings players need too (`snow_locks`, `depth_by_climate`
+and snowy plants from `equinox-common.toml`). On a server, its own file decides;
 the config screen shows those settings locked. With real time on, season, week and day length are locked too.
 
 ## Main options
