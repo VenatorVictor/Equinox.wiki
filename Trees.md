@@ -40,6 +40,12 @@ drops them too. Planting one grows the tree's sapling. Leaves placed by players 
 | Birch | dark catkins on the bare twigs all winter, yellow at leaf-out | seed catkins, green all summer, brown in autumn | late September to early November | Birch Seeds |
 | Spruce | red pollen cones at the end of late spring | seed cones, red in spring, green in summer, brown in early autumn; old cones stay over winter | mid September to late October | Spruce Cone |
 
+![Oak through the year: leaves, the bearing leaf blocks with catkins, flowers and acorns, and the acorn](images/oak-year.png)
+
+![Spruce through the year: pollen cones, seed cones on the bearing leaf blocks, and the spruce cone](images/spruce-year.png)
+
+*Each picture starts on its date (48-day seasons). The bearing rows are the leaf blocks that grow acorns or seed cones.*
+
 ## Snow on leaves
 
 Leaves under a snow layer get snow on the top of their leaves, twigs, catkins and cones (bare

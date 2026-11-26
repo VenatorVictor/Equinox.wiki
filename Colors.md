@@ -8,6 +8,9 @@ All client side, set in `equinox-client.toml`.
 - **Seasonal textures**: flowers bud, bloom and go to seed, and some plants change through the year
   (`seasonal_textures`). They change by the week (see [[Seasons#weeks]]); a resource pack names its steps
   `<season>_week_<1..12>`.
+
+  ![Lily of the valley through the year: leaves, buds, flowers, seeds](images/lily-of-the-valley-year.png)
+
 - **Crops** can look different by season (`crop_looks`, `crop_colors`).
 - **Trees**: leaf colors, leaf fall, blossoms, catkins, acorns, seeds and cones are on [[Trees]].
 
