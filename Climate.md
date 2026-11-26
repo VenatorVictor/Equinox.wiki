@@ -14,7 +14,7 @@ Every place has an air temperature in °C, worked out from:
 5. **Time of day, height and caves**: nights are colder, mountains are colder, and cave biomes have a fixed
    temperature.
 6. **Season and daily variation** (see [[Seasons]]).
-7. **Geothermal patches**: in biomes tagged `equinox:geothermal`, the patches where world generation places hot
+7. **Hot springs** (geothermal patches): in biomes tagged `equinox:geothermal`, the patches where world generation places hot
    ground and steaming pools (vanilla's biome info noise at 1/1000 scale, above 0.45; the same test the generation
    uses) are 1.5 °C warmer and their daily mean never drops below 6 °C, so no snow lies and water doesn't freeze
    there. The warmth fades in over a short band at each patch's edge. Equinox ships the tag empty; a world

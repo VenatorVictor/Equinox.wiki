@@ -9,7 +9,7 @@ Performance), a description for each setting and its performance cost.
 |---|---|---|
 | `config/equinox-server.toml` | server | seasons, weeks, real time, climate, crops, day length |
 | `config/equinox-common.toml` | server | snowfall, snow cover, snowy plants |
-| `config/equinox-client.toml` | client | colors, leaves, textures, crop looks, snow animation, Distant Horizons |
+| `config/equinox-client.toml` | client | colors, leaves, textures, crop looks, snow animation, Distant Horizons, calendar date position |
 
 Server settings are sent to the clients, with the snow settings players need too (`snow_locks`, `depth_by_climate`
 and snowy plants from `equinox-common.toml`). On a server, its own file decides;
@@ -31,5 +31,6 @@ the config screen shows those settings locked. With real time on, season, week a
 | `day_minutes` | 20 | real minutes per Minecraft day, 0 = leave the world's speed |
 | `real_time` | false | follow the real clock and date (see [[Seasons#real-time|Real time]]) |
 | `time_zone` | empty | real time's clock, e.g. `Europe/Lisbon`; empty = the server's own |
+| `hud_position` | TOP_LEFT | client: where the held calendar's date box shows: `TOP_LEFT`, `TOP_CENTER`, `TOP_RIGHT`, `BOTTOM_LEFT`, `BOTTOM_RIGHT` or `ABOVE_HOTBAR` |
 
 See the descriptions in the config screen or the files for everything else.

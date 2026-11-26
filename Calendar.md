@@ -20,7 +20,8 @@ Recipe (shaped):
   season strip shows the season's colour and 14 dots stand for the month: past days red, today in the season's
   colour, later days grey. Right click it to open the pages. It drops if the wall is broken.
 - **Anywhere else**: right click opens the pages.
-- **Held** (either hand): a line at the top left shows the month, season and year, and the day below.
+- **Held** (either hand): a box shows the month, season and year, and the day below. It sits at the top left by
+  default; the client setting `hud_position` moves it (see [[Configuration]]).
 - The item's sprite shows the season's colour.
 
 ## Pages

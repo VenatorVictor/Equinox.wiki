@@ -8,5 +8,8 @@
 
 Seasons: `spring`, `summer`, `autumn`, `winter`.
 
-`/time set` with a time of day keeps the date. In [[Seasons#real-time|real time]], `/time set`, `/time add`,
+Equinox counts the date from the world's day counter. Vanilla `/time set` with a time of day (`day`, `noon`,
+`night`, `midnight` or a number under 24000) now only moves the clock within today, instead of sending the world back
+to the first day of spring. `/time add`, and `/time set` with 24000 or more, still move the day counter and so the
+date; `/season set` and `/season add` are the ways to change the date. In [[Seasons#real-time|real time]], `/time set`, `/time add`,
 `/season set` and `/season add` are refused (also through `/execute ... run`).

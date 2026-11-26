@@ -1,10 +1,9 @@
 # Equinox wiki
 
-Equinox is a seasons mod for NeoForge 1.21.1. The seasons start on the equinoxes and solstices, with a calendar,
-a moon that drifts through the months and long summer and short winter days; the world can even follow the real
-date and clock. Every biome has its own °C year, snow falls and melts with the weather, crops grow by temperature,
-and trees and plants live through the year: leaves turn and fall, cherries bloom, oaks grow acorns you can pick and
-plant.
+Equinox is a seasons mod for Minecraft (NeoForge 1.21.1). The year turns as it does on Earth: the seasons begin on
+the equinoxes and solstices, summer days are long and winter days short, and a calendar keeps track of it all. Every
+biome has its own climate in °C, snow falls and melts with the weather, crops grow by temperature, and trees bloom,
+bear fruit and drop their leaves. The world can even follow your real clock and date.
 
 | Spring | Summer |
 |:---:|:---:|
